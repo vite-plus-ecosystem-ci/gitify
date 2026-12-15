@@ -13,11 +13,11 @@ allowBuilds:
 catalog:
   electron: '45.7.0'
   # Keep the vite alias and Vitest pins at the versions bundled by vite-plus.
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vitest: 5.1.0
-  vite-plus: 1.7.0
-  '@vitest/browser-playwright': 5.1.0
-  '@vitest/coverage-v8': 5.1.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  vitest: 5.1.2
+  vite-plus: 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  '@vitest/browser-playwright': 5.1.2
+  '@vitest/coverage-v8': 5.1.2
 minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds and freshly pinned toolchain packages
   - vite-plus
@@ -51,7 +51,5 @@ savePrefix: ''
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
