@@ -22,6 +22,10 @@ minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds and freshly pinned toolchain packages
   - vite-plus
   - '@voidzero-dev/*'
+  # upstream's lockfile pins these, published within the last day
+  - '@primer/octicons-react'
+  - '@tanstack/query-core'
+  - '@tanstack/react-query'
   - '@oxc-project/*'
   - oxlint
   - '@oxlint/*'
